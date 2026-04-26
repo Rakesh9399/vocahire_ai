@@ -1,6 +1,6 @@
 import PageBreadcrumb from "../components/common/PageBreadCrumb";
 import PageMeta from "../components/common/PageMeta";
-
+// this is Blank page, you can use this page as a blank page to create new pages by copying this page and changing the content and title of the page meta and breadcrumb
 export default function Blank() {
   return (
     <div>
